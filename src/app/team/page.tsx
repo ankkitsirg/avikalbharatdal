@@ -8,7 +8,7 @@ const team = [
         name: "Shri Diwakar Prakash Tiwari",
         designation: "President",
         address: "Lucknow, India",
-        image: "",
+        image: "/diwakartiwari.jpeg",
     },
     {
         name: "Shri Vimal Kumar Shukla",
@@ -33,13 +33,13 @@ const team = [
         name: "Shri Mahendra Pratap",
         designation: "General Secretary",
         address: "Lucknow, Uttar Pradesh",
-        image: "",
+        image: "/mahendra.jpeg",
     },
     {
         name: "Shri Sudhir Kumar Gupta",
         designation: "Treasurer",
         address: "Lucknow, Uttar Pradesh",
-        image: "",
+        image: "/sudhirgupta.jpeg",
     }
 
 
