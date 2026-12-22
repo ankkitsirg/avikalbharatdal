@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 
-
 const team = [
     {
         name: "Shri Diwakar Prakash Tiwari",
@@ -16,7 +15,6 @@ const team = [
         address: "Lucknow, Uttar Pradesh",
         image: "",
     },
-   
     {
         name: "Shri Keleshwari Pratap Singh",
         designation: "General Secretary",
@@ -34,23 +32,20 @@ const team = [
         designation: "General Secretary",
         address: "Lucknow, Uttar Pradesh",
         image: "/mahendra.jpeg",
+        hideBorder: true,
     },
     {
         name: "Shri Sudhir Kumar Gupta",
         designation: "Treasurer",
         address: "Lucknow, Uttar Pradesh",
         image: "/sudhirgupta.jpeg",
-    }
-
-
+    },
 ];
 
 export default function TeamPage() {
     return (
         <main className="min-h-screen bg-gray-50">
-
             {/* HERO SECTION */}
-
             <section className="text-center py-16 px-6 bg-gradient-to-r from-orange-500 to-red-500 text-white">
                 <h1 className="text-4xl lg:text-5xl font-bold mb-4">
                     Meet Our Leadership
@@ -63,35 +58,29 @@ export default function TeamPage() {
             </section>
 
             {/* TEAM GRID */}
-
             <section className="max-w-7xl mx-auto px-6 py-16">
-
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10">
-
                     {team.map((member, index) => (
-
                         <div
                             key={index}
                             className="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden"
                         >
-
                             {/* IMAGE */}
-
-                            <div className="relative h-60 w-full overflow-hidden">
-
+                            <div className="relative aspect-[4/5] w-full overflow-hidden bg-gray-100">
                                 <Image
                                     src={member.image || "/anonymous_male.jpg"}
                                     alt={member.name}
                                     fill
-                                    className="object-cover group-hover:scale-110 transition duration-500"
+                                    className={`object-cover object-top transition duration-500 ${
+                                        member.hideBorder
+                                            ? "scale-110 group-hover:scale-120"
+                                            : "group-hover:scale-110"
+                                    }`}
                                 />
-
                             </div>
 
                             {/* INFO */}
-
                             <div className="p-6 text-center">
-
                                 <h3 className="text-xl font-bold text-gray-800">
                                     {member.name}
                                 </h3>
@@ -105,25 +94,16 @@ export default function TeamPage() {
                                 </p>
 
                                 {/* SOCIAL ICONS */}
-
                                 <div className="flex justify-center gap-4 mt-4 opacity-70">
-
                                     <span className="cursor-pointer hover:text-blue-600">🌐</span>
                                     <span className="cursor-pointer hover:text-blue-500">🐦</span>
                                     <span className="cursor-pointer hover:text-blue-700">in</span>
-
                                 </div>
-
                             </div>
-
                         </div>
-
                     ))}
-
                 </div>
-
             </section>
-
         </main>
     );
 }
