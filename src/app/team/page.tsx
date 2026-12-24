@@ -13,19 +13,25 @@ const team = [
         name: "Shri Vimal Kumar Shukla",
         designation: "Vice President",
         address: "Lucknow, Uttar Pradesh",
+        image: "/vimal.jpeg",
+    },
+    {
+        name: "Dr Astha Mishra",
+        designation: "Vice President",
+        address: "Lucknow, Uttar Pradesh",
         image: "",
     },
     {
         name: "Shri Keleshwari Pratap Singh",
         designation: "General Secretary",
         address: "Balrampur, Uttar Pradesh",
-        image: "",
+        image: "/kpsingh.jpeg",
     },
     {
         name: "Shri Pramod Kumar Kashyap",
         designation: "General Secretary",
         address: "Lakhimpur Kheri, Uttar Pradesh",
-        image: "",
+        image: "/pramod.jpeg",
     },
     {
         name: "Shri Mahendra Pratap",
