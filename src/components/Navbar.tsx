@@ -96,12 +96,12 @@ export default function Navbar() {
             <option value="ur">اردو</option>
             <option value="bn">বাংলা</option>
           </select>
-          <Link
+          {/* <Link
             href="/login"
             className="text-gray-700 hover:text-orange-600"
           >
             Login
-          </Link>
+          </Link> */}
 
           {/* DONATE BUTTON */}
 
