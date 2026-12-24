@@ -18,8 +18,8 @@ const team = [
     {
         name: "Dr Astha Mishra",
         designation: "Vice President",
-        address: "Lucknow, Uttar Pradesh",
-        image: "/anonymous_female.jpg",
+        address: "kanpur, Uttar Pradesh",
+        image: "/astha.jpeg",
     },
     {
         name: "Shri Keleshwari Pratap Singh",
